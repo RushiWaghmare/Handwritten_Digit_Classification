@@ -1,0 +1,8 @@
+MNIST Digits CNN Summary
+========================
+Test Accuracy: 0.9896
+Test Loss    : 0.0354
+Epochs       : 10
+Artifacts    : acc_curve.png, loss_curve.png, confusion_matrix.png,
+               misclassifications.png, classification_report.txt,
+               label_map.txt, digit_cnn.h5, digit_cnn_final.h5
